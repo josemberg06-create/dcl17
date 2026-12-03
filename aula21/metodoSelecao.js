@@ -1,10 +1,13 @@
 let paragrafos = document.getElementsByTagName('p')
 console.log(paragrafos)
 
-
-paragrafos[1].style.backgroundColor= 'red'
-
-let comClasse =  document.getElementsByClassName('minhaClasse')
+paragrafos[1].style.color = 'red'
+paragrafos[1].style.backgroundColor = 'blue'
+paragrafos[1].innerHTML = 'Fui alterado por JavaScript'
+paragrafos[1].style.fontSize = '40px'
+paragrafos[1].style.margin = '20px'
+paragrafos[1].style.padding = '20px'
+paragrafos[1].style.border = '2px solid black'
 
 console.log(comClasse)
 
@@ -27,8 +30,5 @@ imagem.src = 'https://placehold.co/600x400/orange/white'
 
 let container = document.getElementById('container')
 
-container.innerHTML = 
-`
-<h1>Sou um título de exemplo</h1>
-
-<p> Fui escrito com js em uma div vazia </p>`
+container.innerHTML = `<h1>Alterado por JavaScript</h1>
+<p>Este conteúdo foi alterado por JavaScript</p>`
