@@ -1,8 +1,9 @@
 /*
     let objeto ={
     chave: valor,
-    chave2; valor2}
+    chave2: valor2}
 *//* 
+
 let objeto = {
     chave: valor,
     chave2: valor2
