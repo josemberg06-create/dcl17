@@ -119,18 +119,19 @@ const bebidas = [
 const listaHamburgueres = document.getElementById("listaHamburgueres");
 const listaAcompanhamentos = document.getElementById("listaAcompanhamentos");
 const listaBebidas = document.getElementById("listaBebidas");
+
 const linksMenu = document.querySelectorAll('a')
 
-
-function ocultarSecao(link, secao){
+function ocultarSecao(link, secao) {
   link.classList.add('oculta')
-  secao.classList.add('oculta')
+  secao.classList.add('oculda')
 }
 
-function revelarSecao(link, secao){
+function revelarSecao(link, secao) {
   link.classList.remove('oculta')
   secao.classList.remove('oculta')
 }
+
 
 // =========================================================
 // 3. FUNÇÕES (cada uma com um único objetivo)
@@ -250,15 +251,6 @@ function adicionarAoCarrinho(produto) {
 
 
 
-
-
-
-
-
-
-
-
-
 // =========================================================
 // 4. INÍCIO – monta o cardápio quando a página abre
 // =========================================================
@@ -266,10 +258,10 @@ function adicionarAoCarrinho(produto) {
 montarCardapio();
 ajustarAlturaCabecalho();
 ocultarSecao(linksMenu[1],listaAcompanhamentos)
-
 revelarSecao(linksMenu[1],listaAcompanhamentos)
 
 // mede de novo quando as imagens (como o logo) terminam de carregar
 window.onload = ajustarAlturaCabecalho;
 // e quando o tamanho da janela muda (o menu pode quebrar em duas linhas)
 window.onresize = ajustarAlturaCabecalho;
+
