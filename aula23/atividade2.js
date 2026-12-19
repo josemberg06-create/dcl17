@@ -19,4 +19,59 @@ let promocoes = produtos.map ((promo)=>{
      return proDesconto
 })
 
-console.log(promocoes)
+
+
+//console.log(produtos, descontos)
+
+//mostrar os produtos com desconto apenas se estiver no período promocional
+function exibirProdutosProcionais(promocional){
+    // se promocional true mostra o novo array modificado da promocao
+    // se false  mostra o array original 
+    promocional? console.log(promocoes): console.log(produtos)
+}
+
+exibirProdutosProcionais(true)
+
+// let promocoes = produtos.map((promo)=>{
+
+// let produtoPromo = {...promo}
+
+// let papel = 0.35
+
+// let movel = 0.20
+
+// let livro = 0.50
+
+// let eletronico = 0.25
+
+
+
+// if(promo .categoria === "papelaria"){
+
+// produtoPromo .preco  = promo .preco * (1 - papel )
+
+
+
+// } else if(promo .categoria === "moveis"){
+
+// produtoPromo .preco = promo .preco * (1 - movel )
+
+
+
+// }else if(promo .categoria === "livros"){
+
+// produtoPromo .preco = promo .preco * (1 - livro )
+
+
+
+// }else if (promo .categoria === "eletronicos"){
+
+// produtoPromo .preco = promo .preco * (1 - eletronico )
+
+// }
+
+// return produtoPromo
+
+// });
+
+// console.log(promocoes)
