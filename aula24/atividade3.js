@@ -1,0 +1,5 @@
+const formulario = document.getElementById('formTarefa')
+const campoTarefa = document.getElementById('campoTarefa')
+const aviso = document.getElementById('aviso')
+const contador = document.getElementById('contador')
+const listaTarefa = document.getElementById('listaTarefas')
